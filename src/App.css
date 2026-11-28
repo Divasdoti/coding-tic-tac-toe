@@ -1,0 +1,57 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 36px 18px 22px;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.app-header h1 {
+  margin: 0;
+  color: #f7f8ff;
+  font-size: clamp(2rem, 7vw, 3.2rem);
+  font-weight: 850;
+  letter-spacing: -0.055em;
+}
+
+.app-header h1 span {
+  color: #9380ff;
+}
+
+.brand-icon {
+  width: 54px;
+  height: 54px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  place-items: center;
+  color: #5c8cff;
+  border: 2px solid #4b5b91;
+  border-radius: 13px;
+  font-size: 19px;
+  font-weight: 900;
+}
+
+.brand-icon span:nth-child(2),
+.brand-icon span:nth-child(3) {
+  color: #f04478;
+}
+
+.app-footer {
+  margin-top: 22px;
+  color: #68748e;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 420px) {
+  .app-header { gap: 12px; }
+  .brand-icon { width: 46px; height: 46px; }
+}

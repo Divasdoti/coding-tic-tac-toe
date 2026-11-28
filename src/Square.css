@@ -1,0 +1,57 @@
+.square {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  aspect-ratio: 1;
+  padding: 0;
+  color: #f7f8ff;
+  background: linear-gradient(145deg, #202a45, #192239);
+  border: 2px solid #3a4564;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: transform 150ms ease, border-color 150ms ease, background 150ms ease, box-shadow 150ms ease;
+}
+
+.square:not(:disabled):hover {
+  transform: translateY(-2px);
+  background: #293653;
+  border-color: #7181bd;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+}
+
+.square:disabled { cursor: default; }
+
+.square-mark {
+  display: block;
+  font-size: clamp(2.7rem, 12vw, 4.2rem);
+  font-weight: 900;
+  line-height: 1;
+  animation: mark-in 180ms ease-out;
+}
+
+.square-x .square-mark {
+  color: #5d91ff;
+  text-shadow: 0 0 22px rgba(93,145,255,0.2);
+}
+
+.square-o .square-mark {
+  color: #f04478;
+  text-shadow: 0 0 22px rgba(240,68,120,0.2);
+}
+
+.square-winning {
+  background: linear-gradient(145deg, #254d4a, #1d3d40);
+  border-color: #32b77d;
+  box-shadow: 0 0 20px rgba(50,183,125,0.16);
+}
+
+@keyframes mark-in {
+  from { opacity: 0; transform: scale(0.55); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.square:focus-visible {
+  outline: 3px solid #a99aff;
+  outline-offset: 3px;
+}
