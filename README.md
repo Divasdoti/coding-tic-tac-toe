@@ -3,8 +3,21 @@
 
 Um jogo da velha desenvolvido com **React**, com interface moderna e interativa. O projeto permite que dois jogadores disputem uma partida alternando entre X e O.
 
-## ✨ Funcionalidades
+## Integrantes do Projeto
+| Nome | Matrícula | Papel |
+|---|---|---|
+| Adrianne Vitória Araújo de Lima | 01888546 | Scrum Master |
+| Carlos Eduardo de Vasconcelos Luis | 019004246 | Desenvolvedor |
+| Dimitrys Belarmino de Souza | 01357199 | Desenvolvedor|
+| Gabrielle Sophia Felix Nunes de Souza | 0188389 | Documentador |
+| Júlia Coimbra Ricca | 01881648 | Testador |
+| Maria Eduarda Oliveira de Souza | 018889250 | Testador |
 
+## Objetivo do projeto
+
+Praticar conceitos de desenvolvimento web utilizando React, trabalhando com componentes, gerenciamento de estado, lógica de programação e estilização com CSS.
+
+## Funcionalidades
 - Alternância automática entre os jogadores X e O.
 - Identificação de vitória.
 - Identificação de empate.
@@ -12,14 +25,14 @@ Um jogo da velha desenvolvido com **React**, com interface moderna e interativa.
 - Destaque da combinação vencedora.
 - Botão para reiniciar a partida.
 
-## 🛠️ Tecnologias utilizadas
+## Tecnologias utilizadas
 
 - React
 - JavaScript
 - HTML5
 - CSS3
 
-## 🚀 Como executar o projeto
+## Como executar o projeto
 
 **1. Clone o repositório:**
 
@@ -48,10 +61,6 @@ npm start
 O jogo será disponibilizado em:
 
 `http://localhost:3000`
-
-## 📚 Objetivo do projeto
-
-Praticar conceitos de desenvolvimento web utilizando React, trabalhando com componentes, gerenciamento de estado, lógica de programação e estilização com CSS.
 
 ---
 
