@@ -12,6 +12,7 @@ Um jogo da velha desenvolvido com **React**, com interface moderna e interativa.
 | Gabrielle Sophia Felix Nunes de Souza | 0188389 | Documentador |
 | Júlia Coimbra Ricca | 01881648 | Testador |
 | Maria Eduarda Oliveira de Souza | 018889250 | Testador |
+| Davi Pinheiro de Carvalho Pereira | 01890677 | Desenvolvedor |
 
 ## Objetivo do projeto
 
